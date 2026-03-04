@@ -1,6 +1,6 @@
 {
   "name": "@agentfield/sdk",
-  "version": "0.1.45-rc.1",
+  "version": "0.1.45-rc.3",
   "description": "AgentField TypeScript SDK",
   "type": "module",
   "main": "dist/index.js",
@@ -51,6 +51,14 @@
     "tsx": "^4.19.2",
     "typescript": "^5.3.0",
     "vitest": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/claude-agent-sdk": "*"
+  },
+  "peerDependenciesMeta": {
+    "@anthropic-ai/claude-agent-sdk": {
+      "optional": true
+    }
   },
   "repository": {
     "type": "git",
